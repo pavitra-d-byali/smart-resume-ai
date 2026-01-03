@@ -1,0 +1,10 @@
+project_id = "rwvlneefkowbxvqyvcbs"
+
+[functions.parse-resume]
+verify_jwt = false
+
+[functions.analyze-job]
+verify_jwt = false
+
+[functions.generate-resume]
+verify_jwt = false
